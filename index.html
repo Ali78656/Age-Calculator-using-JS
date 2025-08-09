@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Frontend Mentor | Age Calculator App</title>
+    <link rel="stylesheet" href="Style.css" />
+</head>
+<body>
+    <div class="main">
+      <h1>Age Calculator</h1>
+        <div class="container">
+            <div class="day">
+                <p>Day</p>
+                <input type="number" class="d" min="1" max="31" value="0" />
+            </div>
+            <div class="month">
+                <p>Month</p>
+                <input type="number" class="m" min="1" max="12" value="0" />
+            </div>
+            <div class="year">
+                <p>Year</p>
+                <input type="number" class="y" min="1900" max="2024" value="0" />
+            </div>
+            <button class="btn">Calculate</button>
+        </div>
+
+        <div class="result">
+            <p class="age-result"></p>
+        </div>
+    </div>
+
+    <script src="Script.js"></script>
+</body>
+</html>
